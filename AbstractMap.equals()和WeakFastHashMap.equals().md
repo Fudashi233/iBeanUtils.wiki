@@ -3,8 +3,8 @@
 * **自反性**：对于非 null 的对象 x，必须有 x.equals(x)=true；
 * **对称性**：如果 x.equals(y)=true，那么 y.equals(x) 必须也为true；
 * **传递性**：如果 x.equals(y)=true 而且 y.equals(z)=true，那么x.equals(z) 必须为true；
-* 非空校验：对于非 null 的对象 x，一定有x.equals(null)=false
-* 类型校验：类型不一致，返回false
+* **非空校验**：对于非 null 的对象 x，一定有x.equals(null)=false
+* **类型校验**：类型不一致，返回false
 
 所以，实现模板如下
 ```java
